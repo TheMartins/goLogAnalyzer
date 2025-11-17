@@ -1,0 +1,66 @@
+=======================================================================
+  RELATÓRIO DE ANÁLISE - SendInquireAccessData
+=======================================================================
+
+🕒 AGRUPAMENTO POR PERÍODO DO DIA
+-----------------------------------------------------------------------
+  Madrugada:
+    Success - count: 0, avg: 0.00ms, P95: 0ms, P99: 0ms
+    Consulta - count: 0, avg: 0.00ms, P95: 0ms, P99: 0ms
+
+  Manhã:
+    Success - count: 0, avg: 0.00ms, P95: 0ms, P99: 0ms
+    Consulta - count: 220, avg: 185.55ms, P95: 468ms, P99: 1062ms
+
+  Tarde:
+    Success - count: 0, avg: 0.00ms, P95: 0ms, P99: 0ms
+    Consulta - count: 0, avg: 0.00ms, P95: 0ms, P99: 0ms
+
+  Noite:
+    Success - count: 0, avg: 0.00ms, P95: 0ms, P99: 0ms
+    Consulta - count: 0, avg: 0.00ms, P95: 0ms, P99: 0ms
+
+📊 ESTATÍSTICAS GERAIS
+-----------------------------------------------------------------------
+  Total de operações com SUCCESS: 0
+  Total de operações com TIMEOUT: 0
+  Total de tentativas de RETRY:   0
+  Total de consultas com SUCESSO: 220
+
+📊 DISTRIBUIÇÃO POR FAIXA DE TEMPO (SUCCESS)
+-----------------------------------------------------------------------
+  0-100ms     :    0 
+  100-200ms   :    0 
+  200-500ms   :    0 
+  500-1000ms  :    0 
+  1000-2000ms :    0 
+  2000-5000ms :    0 
+  5000ms+     :    0 
+
+🔍 DURAÇÃO TOTAL DAS CONSULTAS (incluindo retries)
+-----------------------------------------------------------------------
+  Total de consultas:  220
+  Consultas <  1000ms: 216 (98.18%)
+  Consultas >= 1000ms: 4 (1.82%)
+  Consultas >= 2000ms: 0 (0.00%)
+  Consultas >= 3000ms: 0 (0.00%)
+  Consultas >= 4000ms: 0 (0.00%)
+  Consultas >= 5000ms: 0 (0.00%)
+  Consultas >= 6000ms: 0 (0.00%)
+  Consultas >= 7000ms: 0 (0.00%)
+
+  Mínimo:    43ms
+  Máximo:    1176ms
+  Média:     185.55ms
+  Mediana:   113ms
+  P95:       468ms
+  P99:       1062ms
+
+📊 DISTRIBUIÇÃO POR FAIXA (CONSULTAS TOTAIS)
+-----------------------------------------------------------------------
+  0-1000ms    :  216 █████████████████████████████████████████████████
+  1000-2000ms :    4 
+  2000-5000ms :    0 
+  5000ms+     :    0 
+
+=======================================================================

@@ -1,0 +1,72 @@
+=======================================================================
+  RELATÓRIO DE ANÁLISE - SendInquireAccessData
+=======================================================================
+
+📊 ESTATÍSTICAS GERAIS
+-----------------------------------------------------------------------
+  Total de operações com SUCCESS: 4735
+  Total de operações com TIMEOUT: 293
+  Total de tentativas de RETRY:   293
+  Total de consultas com SUCESSO: 4735
+  Taxa de sucesso:                 94.17%
+
+📈 ESTATÍSTICAS DE DURAÇÃO (SUCCESS)
+-----------------------------------------------------------------------
+  Mínimo:    58ms
+  Máximo:    707ms
+  Média:     164.53ms
+  Mediana:   109ms
+  P95:       407ms
+  P99:       613ms
+
+⚠️  ESTATÍSTICAS DE TIMEOUT
+-----------------------------------------------------------------------
+  Mínimo:    701ms
+  Máximo:    820ms
+  Média:     714.51ms
+
+🌐 ESTATÍSTICAS DE RTT (Round Trip Time)
+-----------------------------------------------------------------------
+  Total de medições: 9470
+  Mínimo:    55ms
+  Máximo:    705ms
+  Média:     161.94ms
+  Mediana:   107ms
+
+📊 DISTRIBUIÇÃO POR FAIXA DE TEMPO (SUCCESS)
+-----------------------------------------------------------------------
+  0-100ms     : 1912 ████████████████████
+  100-200ms   : 1566 ████████████████
+  200-500ms   : 1146 ████████████
+  500-1000ms  :  111 █
+  1000-2000ms :    0 
+  2000-5000ms :    0 
+  5000ms+     :    0 
+
+🔍 DURAÇÃO TOTAL DAS CONSULTAS (incluindo retries)
+-----------------------------------------------------------------------
+  Total de consultas:  4735
+  Consultas <  1000ms: 4555 (96.20%)
+  Consultas >= 1000ms: 180 (3.80%)
+  Consultas >= 2000ms: 25 (0.53%)
+  Consultas >= 3000ms: 1 (0.02%)
+  Consultas >= 4000ms: 1 (0.02%)
+  Consultas >= 5000ms: 1 (0.02%)
+  Consultas >= 6000ms: 0 (0.00%)
+  Consultas >= 7000ms: 0 (0.00%)
+
+  Mínimo:    59ms
+  Máximo:    5770ms
+  Média:     210.14ms
+  Mediana:   110ms
+  P95:       555ms
+  P99:       1502ms
+
+📊 DISTRIBUIÇÃO POR FAIXA (CONSULTAS TOTAIS)
+-----------------------------------------------------------------------
+  0-1000ms    : 4555 ████████████████████████████████████████████████
+  1000-2000ms :  155 █
+  2000-5000ms :   24 
+  5000ms+     :    1 
+
+=======================================================================

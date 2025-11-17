@@ -1,0 +1,58 @@
+=======================================================================
+  RELATÓRIO DE ANÁLISE - SendInquireAccessData
+=======================================================================
+
+📊 ESTATÍSTICAS GERAIS
+-----------------------------------------------------------------------
+  Total de operações com SUCCESS: 236
+  Total de operações com TIMEOUT: 0
+  Total de tentativas de RETRY:   0
+  Total de consultas com SUCESSO: 249
+  Taxa de sucesso:                 100.00%
+
+📈 ESTATÍSTICAS DE DURAÇÃO (SUCCESS)
+-----------------------------------------------------------------------
+  Mínimo:    47ms
+  Máximo:    998ms
+  Média:     262.07ms
+  Mediana:   250ms
+  P95:       530ms
+  P99:       764ms
+
+📊 DISTRIBUIÇÃO POR FAIXA DE TEMPO (SUCCESS)
+-----------------------------------------------------------------------
+  0-100ms     :   35 ███████
+  100-200ms   :   45 █████████
+  200-500ms   :  139 █████████████████████████████
+  500-1000ms  :   17 ███
+  1000-2000ms :    0 
+  2000-5000ms :    0 
+  5000ms+     :    0 
+
+🔍 DURAÇÃO TOTAL DAS CONSULTAS (incluindo retries)
+-----------------------------------------------------------------------
+  Total de consultas:  249
+  Consultas <  1000ms: 235 (94.38%)
+  Consultas >= 1000ms: 14 (5.62%)
+  Consultas >= 2000ms: 9 (3.61%)
+  Consultas >= 3000ms: 4 (1.61%)
+  Consultas >= 4000ms: 3 (1.20%)
+  Consultas >= 5000ms: 2 (0.80%)
+  Consultas >= 6000ms: 1 (0.40%)
+  Consultas >= 7000ms: 0 (0.00%)
+
+  Mínimo:    51ms
+  Máximo:    6837ms
+  Média:     399.55ms
+  Mediana:   258ms
+  P95:       1276ms
+  P99:       4295ms
+
+📊 DISTRIBUIÇÃO POR FAIXA (CONSULTAS TOTAIS)
+-----------------------------------------------------------------------
+  0-1000ms    :  235 ███████████████████████████████████████████████
+  1000-2000ms :    5 █
+  2000-5000ms :    7 █
+  5000ms+     :    2 
+
+=======================================================================

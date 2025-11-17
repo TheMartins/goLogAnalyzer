@@ -1,0 +1,1 @@
+Erro ao abrir arquivo: open C:\NewAccess\NewAccess.Communication.CloudService\LogCommunication_CloudService.log: The system cannot find the file specified.
